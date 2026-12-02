@@ -1,0 +1,8 @@
+# Versions used in the paper (Python 3.10). For GPU training, install the torch build matching your CUDA version.
+torch==2.5.1
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15
+scikit-learn>=1.5
+xarray>=2024.1
+netCDF4>=1.6
